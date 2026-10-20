@@ -1,0 +1,38 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Configure API keys",
+			"type": "shell",
+			"command": "${workspaceFolder}/env/bin/python",
+			"args": [
+				"main.py",
+				"--configure-keys"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run router agent",
+			"type": "shell",
+			"command": "${workspaceFolder}/env/bin/python",
+			"args": [
+				"main.py",
+				"Multiply 6 by 7"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run router income tax question",
+			"type": "shell",
+			"command": "${workspaceFolder}/env/bin/python",
+			"args": [
+				"main.py",
+				"how to file income tax return"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}

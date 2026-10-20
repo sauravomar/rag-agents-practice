@@ -1,0 +1,13 @@
+# Core
+jupyter
+python-dotenv
+openai
+tiktoken
+chromadb
+
+# LangGraph workflow and LangChain integrations
+langgraph
+langchain
+langchain-openai
+langchain-chroma
+langchain-text-splitters
